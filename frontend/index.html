@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#254e3c" />
+    <meta
+      name="description"
+      content="Practice technical interviews, understand your skill gaps, and follow a personal study path."
+    />
+    <title>SkillCoach · Your next step</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <section
+      id="auth-screen"
+      class="auth-layout"
+      hidden
+      aria-label="Account access"
+    >
+      <div class="auth-story">
+        <a href="#login" class="brand"
+          ><img
+            src="/favicon.svg"
+            alt=""
+            width="34"
+            height="34"
+          />SkillCoach<span class="brand-dot">.</span></a
+        >
+        <div class="auth-message">
+          <h1>Good interviews start with strong foundations.</h1>
+          <p>
+            A space to practice, find the gaps, and build your way forward. One
+            concept at a time.
+          </p>
+          <div class="subject-tags">
+            <span>Java</span><span>DSA</span><span>SQL</span
+            ><span>Machine learning</span>
+          </div>
+          <div class="auth-path" aria-label="Practice, understand, grow">
+            <span class="path-dot"></span>
+            <div>
+              <strong>Practice your explanation</strong>
+              <p>Type it out or talk it through.</p>
+            </div>
+            <span class="path-dot"></span>
+            <div>
+              <strong>Understand the missing piece</strong>
+              <p>Get feedback on accuracy and clarity.</p>
+            </div>
+            <span class="path-dot"></span>
+            <div>
+              <strong>Follow your own path</strong>
+              <p>Build the prerequisites that matter.</p>
+            </div>
+          </div>
+        </div>
+        <p class="auth-foot">
+          Built for curious minds. Designed for steady progress.
+        </p>
+      </div>
+      <div class="auth-form-wrap">
+        <div class="auth-form-inner">
+          <div class="auth-tabs" role="group" aria-label="Account action">
+            <button type="button" data-action="auth-login" class="active">
+              Log in</button
+            ><button type="button" data-action="auth-register">
+              Create account
+            </button>
+          </div>
+          <h2 id="auth-heading">Welcome back.</h2>
+          <p id="auth-description" class="muted">Pick up where you left off.</p>
+          <form id="auth-form">
+            <div id="name-field" hidden>
+              <label for="name">Your name</label
+              ><input
+                id="name"
+                name="name"
+                autocomplete="name"
+                maxlength="80"
+              />
+            </div>
+            <label for="email">Email address</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              maxlength="254"
+              placeholder="you@university.edu"
+            />
+            <label for="password">Password</label
+            ><input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              maxlength="72"
+              placeholder="Enter your password"
+            />
+            <p id="password-hint" class="field-hint" hidden>
+              Use 10–72 characters (at most 72 UTF-8 bytes).
+            </p>
+            <p id="auth-error" class="error-message" role="alert" hidden></p>
+            <button id="auth-submit" class="button primary full" type="submit">
+              Log in <span aria-hidden="true">→</span>
+            </button>
+          </form>
+          <p class="auth-privacy">
+            Your practice belongs to you. Answers and recordings are encrypted
+            in local storage.
+          </p>
+        </div>
+      </div>
+    </section>
+    <div id="app-shell" class="app-shell" hidden>
+      <aside class="sidebar">
+        <a class="brand" href="#dashboard"
+          ><img
+            src="/favicon.svg"
+            alt=""
+            width="32"
+            height="32"
+          />SkillCoach<span class="brand-dot">.</span></a
+        >
+        <div class="workspace-label">YOUR LEARNING SPACE</div>
+        <nav aria-label="Main navigation">
+          <a href="#dashboard" data-nav="dashboard"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" /></svg
+            >Overview</a
+          >
+          <a href="#interview" data-nav="interview"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 11.5a8 8 0 0 1-8 8H5l-3 2v-10a9 9 0 0 1 18 0Z" />
+              <path d="m8 10-2 2 2 2m8-4 2 2-2 2m-5 2 2-8" /></svg
+            >Practice interview</a
+          >
+          <a href="#path" data-nav="path"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="6" cy="5" r="2" />
+              <circle cx="18" cy="12" r="2" />
+              <circle cx="6" cy="19" r="2" />
+              <path d="M6 7v3a2 2 0 0 0 2 2h8M6 17v-3a2 2 0 0 1 2-2" /></svg
+            >My study path</a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 21v-9m0 4C4 16 3 10 3 5c5 0 9 2 9 7m0 2c0-6 4-9 9-9 0 6-2 10-9 10"
+            /></svg
+          ><strong>Small steps add up.</strong>
+          <p>Understanding the basics is progress, too.</p>
+        </div>
+        <div class="user-menu">
+          <div id="avatar" class="avatar" aria-hidden="true">S</div>
+          <div class="user-detail">
+            <strong id="user-name">Student</strong
+            ><span>Personal workspace</span>
+          </div>
+          <button
+            class="icon-button"
+            data-action="logout"
+            aria-label="Log out"
+            title="Log out"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M10 4H4v16h6m5-12 4 4-4 4m-6-4h10" />
+            </svg>
+          </button>
+        </div>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <span id="page-label">Overview</span>
+          <div>
+            <span class="local-badge"><span></span>Personal practice</span
+            ><time id="today"></time>
+          </div>
+        </header>
+        <main id="main" tabindex="-1"></main>
+        <footer class="workspace-footer">
+          <span>SkillCoach · Learn the why, not just the answer.</span
+          ><span>Java / DSA / SQL / ML</span>
+        </footer>
+      </div>
+    </div>
+    <div
+      id="announcement"
+      class="sr-only"
+      role="status"
+      aria-live="polite"
+    ></div>
+  </body>
+</html>

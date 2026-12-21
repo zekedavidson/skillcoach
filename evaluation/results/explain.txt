@@ -1,0 +1,9 @@
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	a	NULL	ALL	PRIMARY	NULL	NULL	NULL	4	25.00	Using where; Using temporary; Using filesort
+1	SIMPLE	s	NULL	eq_ref	PRIMARY	PRIMARY	8	skillcoach.a.id	1	100.00	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	a	NULL	range	idx_attempt_user_created	idx_attempt_user_created	15	NULL	3	100.00	Using where; Using index; Using temporary; Using filesort
+1	SIMPLE	s	NULL	eq_ref	PRIMARY	PRIMARY	8	skillcoach.a.id	1	100.00	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	a	NULL	range	PRIMARY,idx_attempt_user_created	idx_attempt_user_created	15	NULL	3	100.00	Using where; Using index; Using temporary; Using filesort
+1	SIMPLE	s	NULL	eq_ref	PRIMARY	PRIMARY	8	skillcoach.a.id	1	100.00	NULL

@@ -1,0 +1,11 @@
+question_id,answer_text,human_accuracy,human_clarity,grader
+1,"A variable is a named storage location with a declared type. Declaration specifies the type and name. Initialization assigns the first value, for example int count = 0.",10,9,sample_author
+1,"A variable holds a value. I can change it.",4,5,sample_author
+13,"Binary search requires sorted data. It compares the target to the middle element and halves the search interval each step. Its time complexity is O(log n).",10,9,sample_author
+13,"I check every item from left to right until I find it.",1,6,sample_author
+19,"A binary search tree has a root and at most two children per node. Keys in the left subtree are smaller and those in the right are larger. Search follows comparisons, taking O(h) time for height h.",10,9,sample_author
+19,"A tree stores items in nodes and it has children.",4,5,sample_author
+21,"SELECT chooses columns from a table. FROM identifies the table and WHERE filters rows using a condition. The result contains only rows for which the condition is true.",10,9,sample_author
+21,"SQL means a database. It is useful for data.",1,4,sample_author
+35,"Logistic regression computes a weighted sum of features and passes it through a sigmoid to obtain a probability between zero and one. A threshold converts that probability into a binary class.",10,9,sample_author
+35,"It predicts a continuous number using a straight line.",2,6,sample_author

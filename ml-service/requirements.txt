@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn==0.34.2
+scikit-learn==1.6.1
+sentence-transformers==4.1.0
+faster-whisper==1.1.1
+torch==2.7.0
+transformers==4.51.3
+numpy==2.2.5
+pytest==8.3.5
+httpx==0.28.1
